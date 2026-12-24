@@ -1,5 +1,3 @@
-# Employee-Management-System-SQL
-A beginner-friendly Employee Management System project using MySQL.
 # Employee Management System Using MySQL
 
 ## Project Overview
